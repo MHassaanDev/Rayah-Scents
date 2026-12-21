@@ -85,7 +85,7 @@ export default function ComingSoon() {
                 COMING SOON
             </Text>
             <Text variant="h5" sx={{ '@media (max-width:600px)': { fontSize: '1.4rem' } }}>
-                April 2026
+                January 2027
             </Text>
             <Box mt={4}>
                 <Text variant="body1">
